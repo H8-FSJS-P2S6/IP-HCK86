@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Admin CGK",
+    "email": "admin@cgk.dev",
+    "password": "$2a$10$E2aRfQ2o1eYl7Y0N9GPGXOkq6EoQjS1Vd1a0bJ9K9F3HkzBtZQk7i",
+    "role": "admin"
+  },
+  {
+    "name": "Staff CGK",
+    "email": "staff@cgk.dev", 
+    "password": "$2a$10$E2aRfQ2o1eYl7Y0N9GPGXOkq6EoQjS1Vd1a0bJ9K9F3HkzBtZQk7i",
+    "role": "Staff"
+  }
+]
