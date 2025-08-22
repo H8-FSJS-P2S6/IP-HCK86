@@ -6,11 +6,6 @@ const { hashPassword, checkPassword } = require('../helpers/userBcrypt');
 
 module.exports = (sequelize, DataTypes) => {
   class User extends Model {
-    /**
-     * Helper method for defining associations.
-     * This method is not a part of Sequelize lifecycle.
-     * The `models/index` file will call this method automatically.
-     */
     static associate(models) {
       // define association here
     }
@@ -56,13 +51,15 @@ module.exports = (sequelize, DataTypes) => {
     sequelize,
     modelName: 'User',
   });
+  
   User.beforeCreate((user) => {
     user.password = hashPassword(user.password);
   });
 
+  // Add the missing instance method
   User.prototype.checkPassword = function(plainPassword) {
     return checkPassword(plainPassword, this.password);
-};
+  };
 
   return User;
 };
