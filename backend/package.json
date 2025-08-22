@@ -5,8 +5,8 @@
   "type": "commonjs",
   "scripts": {
     "dev": "npx nodemon bin/www",
-    "start": "node server.js",
-    "test": "jest --runInBand",
+    "start": "node bin/www",
+    "test": "jest --verbose --detectOpenHandles --runInBand",
     "lint": "eslint . --ext .js",
     "db:create": "sequelize-cli db:create",
     "db:migrate": "sequelize-cli db:migrate",

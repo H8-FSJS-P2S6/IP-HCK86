@@ -3,6 +3,7 @@
 const usersData = require('../data/users.json');
 const schedulesData = require('../data/schedules.json');
 const passengersData = require('../data/passengers.json');
+const { hashPassword } = require("../helpers/userBcrypt");
 
 module.exports = {
   async up (queryInterface) {
@@ -16,6 +17,7 @@ module.exports = {
 
     const users = usersData.map(user => ({
       ...user,
+      password: hashPassword(user.password),
       createdAt: new Date(),
       updatedAt: new Date()
     }));
