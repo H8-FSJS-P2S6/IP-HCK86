@@ -1,8 +1,7 @@
 const router = require('express').Router();
 const ctrl = require('../controllers/externalController');
 
-router.get('/weather', ctrl.weather);
-router.get('/sightseeing', ctrl.sightseeing);
-router.get('/dining', ctrl.dining);
+// Public routes - no authentication required
+router.get('/weather/global', ctrl.getWeatherPublic);
 
 module.exports = router;
