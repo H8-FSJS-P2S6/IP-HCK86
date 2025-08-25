@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+dist/
+build/
+.env
+# Mac
+.DS_Store
+# Coverage
+coverage/
+# Logs
+logs
+*.log
+sandbox.js

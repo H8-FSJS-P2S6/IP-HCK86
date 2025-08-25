@@ -1,0 +1,140 @@
+[
+  {
+    "flightNumber": "QZ8551",
+    "time": "2025-08-23T08:00:00.000Z",
+    "destinationCity": "Kota Kinabalu",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "MH724",
+    "time": "2025-08-23T10:30:00.000Z",
+    "destinationCity": "Kuala Lumpur",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA103",
+    "time": "2025-08-23T12:15:00.000Z",
+    "destinationCity": "Ho Chi Minh City",
+    "status": "DELAYED"
+  },
+  {
+    "flightNumber": "GA104",
+    "time": "2025-08-23T14:45:00.000Z",
+    "destinationCity": "Hanoi",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA105",
+    "time": "2025-08-23T16:20:00.000Z",
+    "destinationCity": "Penang",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "ET629",
+    "time": "2025-08-23T18:30:00.000Z",
+    "destinationCity": "Bangkok",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "CX718",
+    "time": "2025-08-23T20:00:00.000Z",
+    "destinationCity": "Hong Kong",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA108",
+    "time": "2025-08-24T06:30:00.000Z",
+    "destinationCity": "Colombo",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "SQ967",
+    "time": "2025-08-24T08:45:00.000Z",
+    "destinationCity": "Singapore",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA110",
+    "time": "2025-08-24T11:15:00.000Z",
+    "destinationCity": "Taipei",
+    "status": "BOARDING"
+  },
+  {
+    "flightNumber": "GA111",
+    "time": "2025-08-24T13:30:00.000Z",
+    "destinationCity": "Muscat",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA112",
+    "time": "2025-08-24T15:45:00.000Z",
+    "destinationCity": "Mumbai",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "GA113",
+    "time": "2025-08-24T17:20:00.000Z",
+    "destinationCity": "Perth",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "OD0162",
+    "time": "2025-08-24T19:00:00.000Z",
+    "destinationCity": "Johor Bahru",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "EK0398",
+    "time": "2025-08-24T21:30:00.000Z",
+    "destinationCity": "Dubai",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "QR0956",
+    "time": "2025-08-25T07:15:00.000Z",
+    "destinationCity": "Doha",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "EY472",
+    "time": "2025-08-25T09:45:00.000Z",
+    "destinationCity": "Abu Dhabi",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "EY0474",
+    "time": "2025-08-25T12:00:00.000Z",
+    "destinationCity": "Guangzhou",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "QF0042",
+    "time": "2025-08-25T14:30:00.000Z",
+    "destinationCity": "Sydney",
+    "status": "DELAYED"
+  },
+  {
+    "flightNumber": "TK0066",
+    "time": "2025-08-25T16:45:00.000Z",
+    "destinationCity": "Istanbul",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "JL0720",
+    "time": "2025-08-25T19:00:00.000Z",
+    "destinationCity": "Tokyo",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "KE0628",
+    "time": "2025-08-25T21:15:00.000Z",
+    "destinationCity": "Seoul",
+    "status": "ON_TIME"
+  },
+  {
+    "flightNumber": "KL0810",
+    "time": "2025-08-26T08:30:00.000Z",
+    "destinationCity": "Amsterdam",
+    "status": "ON_TIME"
+  }
+]
